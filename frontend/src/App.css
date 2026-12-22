@@ -1,0 +1,52 @@
+
+.page-background {
+  width: 100%;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.app-container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #ffffff;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.app-container .sidebar {
+  width: 80px;
+  min-width: 80px;
+  height: 100%;
+}
+
+.app-container .chat-list {
+  width: 295px;
+  min-width: 295px;
+  height: 100%;
+}
+
+.app-container .chat-window {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+}
+
+.app-container .group-info {
+  width: 230px;
+  min-width: 230px;
+  height: 100%;
+}
+
+.empty-section,
+.simple-page {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+  overflow-y: auto;
+}
